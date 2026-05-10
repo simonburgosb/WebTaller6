@@ -1,11 +1,9 @@
+# Memoria Viva Website
 
-  # Memoria Viva Web Design (Copy)
+Memoria viva webesite is a place that provides all the info of the project that was made for Santa Fe de Antioquia more specific for the Matronas and their legacy to the culture of this beatiful town
 
-  This is a code bundle for Memoria Viva Web Design (Copy). The original project is available at https://www.figma.com/design/DUdKhEZfJ38F3WiiWgDZ6K/Memoria-Viva-Web-Design--Copy-.
+## Running the code
 
-  ## Running the code
+Run `npm i` to install the dependencies.
 
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  
+Run `npm run dev` to start the development server.
