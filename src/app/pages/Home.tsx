@@ -239,11 +239,7 @@ export default function Home() {
       <section className="py-32 px-8">
         <div className="max-w-7xl mx-auto grid grid-cols-12 gap-12 items-center">
           <motion.div {...fadeInUp} className="col-span-12 md:col-span-6">
-            <ImageWithFallback
-              src="https://images.unsplash.com/photo-1773064525085-304ec4787e5a?w=800&h=600&fit=crop&auto=format"
-              alt="Libro antiguo y cuaderno de campo"
-              className="w-full h-96 object-cover rounded-xl shadow-xl"
-            />
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/lU2QNYkr05g?si=5yfBxMrZC2rmzMOD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </motion.div>
           <motion.div {...fadeInUp} className="col-span-12 md:col-span-6 space-y-6">
             <h2 className="text-5xl text-[#2C2416] mb-6" style={{ fontFamily: "Georgia, serif" }}>
